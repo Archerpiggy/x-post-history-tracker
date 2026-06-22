@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>X Post History</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <div class="app">
+      <header class="header">
+        <h1>X History</h1>
+        <p>Visited x.com posts saved locally.</p>
+      </header>
+
+      <label class="search-wrap" for="search">
+        <span>Search</span>
+        <input id="search" type="search" placeholder="Filter by title" />
+      </label>
+
+      <main>
+        <div id="count" class="count"></div>
+        <ul id="historyList" class="history-list"></ul>
+        <div id="emptyState" class="empty-state hidden">No history items found.</div>
+      </main>
+    </div>
+
+    <script src="popup.js"></script>
+  </body>
+</html>
